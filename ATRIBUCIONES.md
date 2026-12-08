@@ -14,6 +14,7 @@ se hace público, mantén este archivo junto con las imágenes.
 | `ecografias/73591428/2026-11-20-eco-9302/01.jpg` | 3D and 4D Ultrasound Imaging in Navi Mumbai | Goleisureintl | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:3D_and_4D_Ultrasound_Imaging_in_Navi_Mumbai.jpg |
 | `ecografias/74523691/2026-11-20-eco-9402/01.jpg` | 18 Week Ultrasound (4973610609) | robmcbell (Houston, USA) | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:18_Week_Ultrasound_(4973610609).jpg |
 | `ecografias/71649352/2026-11-20-eco-9304/01.jpg` | Obstetric Ultrasound Polaroid Photograph 1985 | Ptrump16 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Obstetric_Ultrasound_Polaroid_Photograph_1985.jpg |
+| `ecografias/78451259/2026-11-06-eco-9501/01.jpg` | Ultrasound Scan ND 066 | Nevit Dilmen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Ultrasound_Scan_ND_066.jpg |
 | `ecografias/84121946/2026-09-25-eco-901/01.jpg` | Imagen previa del repositorio (Ana) | — | Verificar | — |
 | `ecografias/84121946/2026-09-25-eco-901/video-01.mp4` | Video previo del repositorio (Ana) | — | Verificar | — |
 
@@ -32,6 +33,17 @@ se hace público, mantén este archivo junto con las imágenes.
 Las firmas `dr-rodolfo-pizarro.png` y `dra-joanssye-guevara.png` provienen de
 los archivos que ya existían en el repositorio (`firma_doctor.png` y
 `firma_doctor2.png`). No se agregó una firma nueva de terceros.
+
+## Videos de ecografía
+
+Los archivos `video-01.mp4` de Melissa, Jennyfer, Cinthia, Rosa, Yanina,
+Fiorella y Elizabeth son animaciones de demostración generadas a partir de
+la imagen `01.jpg` de cada carpeta (zoom/pan suave). No son videos clínicos
+reales. El video de Ana (`ecografias/84121946/.../video-01.mp4`) ya existía
+en el repositorio.
+
+Si consigues videos reales de las ecografías, reemplaza el `video-01.mp4`
+manteniendo el nombre.
 
 ## Nota
 

@@ -1,4 +1,4 @@
-CONTENIDO DE ESTA CARPETA
+﻿CONTENIDO DE ESTA CARPETA
 =========================
 
 Paciente : CINTHIA DEL PILAR RODRIGUEZ VASQUEZ
@@ -8,6 +8,7 @@ ID eco   : 9303
 Fecha    : 2026-11-20
 Semanas  : 10
 Archivo  : 01.jpg
+Video    : video-01.mp4
 Contenido: Embrion temprano, 10-12 semanas.
 
 URL publica:

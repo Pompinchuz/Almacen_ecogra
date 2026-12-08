@@ -1,0 +1,18 @@
+CONTENIDO DE ESTA CARPETA
+=========================
+
+Paciente : ELIZABETH CAMPOS DOMINGUEZ
+DNI      : 78451259
+Tipo     : Ecografia obstetrica
+ID eco   : 9501
+Fecha    : 2026-11-06
+Semanas  : 36
+Archivo  : 01.jpg
+Video    : video-01.mp4
+Contenido: Ecografia de 36 semanas.
+
+URL publica:
+https://raw.githubusercontent.com/Pompinchuz/Almacen_ecogra/main/ecografias/78451259/2026-11-06-eco-9501/01.jpg
+
+Nota: la imagen y el video son ilustrativos para la demo. Si tienes la
+ecografia real, reemplaza 01.jpg y video-01.mp4 manteniendo los nombres.

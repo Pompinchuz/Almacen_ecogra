@@ -1,4 +1,4 @@
-CONTENIDO DE ESTA CARPETA
+﻿CONTENIDO DE ESTA CARPETA
 =========================
 
 Paciente : ROSA ELENA BANCES CHUNGA
@@ -8,6 +8,7 @@ ID eco   : 9304
 Fecha    : 2026-11-20
 Semanas  : 33
 Archivo  : 01.jpg
+Video    : video-01.mp4
 Contenido: Ecografia de 33 semanas.
 
 URL publica:

@@ -1,4 +1,4 @@
-CONTENIDO DE ESTA CARPETA
+﻿CONTENIDO DE ESTA CARPETA
 =========================
 
 Paciente : YANINA MERCEDES CIEZA ALVARADO
@@ -8,6 +8,7 @@ ID eco   : 9401
 Fecha    : 2026-11-20
 Semanas  : 24
 Archivo  : 01.jpg
+Video    : video-01.mp4
 Contenido: Perfil fetal de segundo trimestre.
 
 URL publica:

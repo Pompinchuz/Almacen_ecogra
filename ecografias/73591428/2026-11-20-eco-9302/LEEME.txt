@@ -1,4 +1,4 @@
-CONTENIDO DE ESTA CARPETA
+﻿CONTENIDO DE ESTA CARPETA
 =========================
 
 Paciente : JENNYFER ALEXANDRA VILLALOBOS CRUZ
@@ -8,6 +8,7 @@ ID eco   : 9302
 Fecha    : 2026-11-20
 Semanas  : 28
 Archivo  : 01.jpg
+Video    : video-01.mp4
 Contenido: Ecografia 3D/4D de tercer trimestre.
 
 URL publica:

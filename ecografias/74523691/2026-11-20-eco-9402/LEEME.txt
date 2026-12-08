@@ -1,4 +1,4 @@
-CONTENIDO DE ESTA CARPETA
+﻿CONTENIDO DE ESTA CARPETA
 =========================
 
 Paciente : FIORELLA CRISTINA PUICON VILLEGAS
@@ -8,6 +8,7 @@ ID eco   : 9402
 Fecha    : 2026-11-20
 Semanas  : 32
 Archivo  : 01.jpg
+Video    : video-01.mp4
 Contenido: Ecografia de tercer trimestre.
 
 URL publica:

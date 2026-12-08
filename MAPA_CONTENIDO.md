@@ -25,19 +25,14 @@ https://raw.githubusercontent.com/Pompinchuz/Almacen_ecogra/main/
 
 | Carpeta | Paciente | DNI | Eco ID | Semanas | Archivo | Qué imagen debe ir |
 |---|---|---|---|---|---|---|
-| `ecografias/72864195/2026-11-20-eco-9303/` | CINTHIA DEL PILAR RODRIGUEZ VASQUEZ | 72864195 | 9303 | 10 | `01.jpg` | Ecografía de embrión temprano, 10-12 semanas |
-| `ecografias/74128563/2026-11-20-eco-9301/` | MELISSA KATHERINE SANDOVAL RIOS | 74128563 | 9301 | 20 | `01.jpg` | Perfil fetal de 20 semanas |
-| `ecografias/73859412/2026-11-20-eco-9401/` | YANINA MERCEDES CIEZA ALVARADO | 73859412 | 9401 | 24 | `01.jpg` | Perfil fetal de segundo trimestre |
-| `ecografias/73591428/2026-11-20-eco-9302/` | JENNYFER ALEXANDRA VILLALOBOS CRUZ | 73591428 | 9302 | 28 | `01.jpg` | Ecografía 3D/4D de tercer trimestre |
+| `ecografias/72864195/2026-11-20-eco-9303/` | CINTHIA DEL PILAR RODRIGUEZ VASQUEZ | 72864195 | 9303 | 10 | `01.jpg` + `video-01.mp4` | Ecografía de embrión temprano, 10-12 semanas |
+| `ecografias/74128563/2026-11-20-eco-9301/` | MELISSA KATHERINE SANDOVAL RIOS | 74128563 | 9301 | 20 | `01.jpg` + `video-01.mp4` | Perfil fetal de 20 semanas |
+| `ecografias/73859412/2026-11-20-eco-9401/` | YANINA MERCEDES CIEZA ALVARADO | 73859412 | 9401 | 24 | `01.jpg` + `video-01.mp4` | Perfil fetal de segundo trimestre |
+| `ecografias/73591428/2026-11-20-eco-9302/` | JENNYFER ALEXANDRA VILLALOBOS CRUZ | 73591428 | 9302 | 28 | `01.jpg` + `video-01.mp4` | Ecografía 3D/4D de tercer trimestre |
 | `ecografias/84121946/2026-09-25-eco-901/` | ANA LUCIA QUISPE RAMOS | 84121946 | 901 | 29 | `01.jpg` + `video-01.mp4` | Ecografía de 29 semanas + video |
-| `ecografias/74523691/2026-11-20-eco-9402/` | FIORELLA CRISTINA PUICON VILLEGAS | 74523691 | 9402 | 32 | `01.jpg` | Ecografía de tercer trimestre |
-| `ecografias/71649352/2026-11-20-eco-9304/` | ROSA ELENA BANCES CHUNGA | 71649352 | 9304 | 33 | `01.jpg` | Ecografía de 33 semanas |
-
-Paciente sin ecografía registrada:
-
-- `ecografias/78451259/` — ELIZABETH CAMPOS DOMINGUEZ. Está gestante en la
-  base, pero no tiene fila en `m99_ecografia_obstetrica`. Si se le crea una
-  ecografía, usar `2026-MM-DD-eco-<id>/01.jpg`.
+| `ecografias/74523691/2026-11-20-eco-9402/` | FIORELLA CRISTINA PUICON VILLEGAS | 74523691 | 9402 | 32 | `01.jpg` + `video-01.mp4` | Ecografía de tercer trimestre |
+| `ecografias/71649352/2026-11-20-eco-9304/` | ROSA ELENA BANCES CHUNGA | 71649352 | 9304 | 33 | `01.jpg` + `video-01.mp4` | Ecografía de 33 semanas |
+| `ecografias/78451259/2026-11-06-eco-9501/` | ELIZABETH CAMPOS DOMINGUEZ | 78451259 | 9501 | 36 | `01.jpg` + `video-01.mp4` | Ecografía de 36 semanas |
 
 URLs resultantes:
 
@@ -49,6 +44,7 @@ URLs resultantes:
 .../ecografias/84121946/2026-09-25-eco-901/01.jpg
 .../ecografias/74523691/2026-11-20-eco-9402/01.jpg
 .../ecografias/71649352/2026-11-20-eco-9304/01.jpg
+.../ecografias/78451259/2026-11-06-eco-9501/01.jpg
 ```
 
 ---
@@ -110,4 +106,6 @@ Orden:
 1. Subir este repo a GitHub (`main`).
 2. Confirmar que las URLs `raw.githubusercontent.com` responden.
 3. Ejecutar `07_actualizar_rutas_ecografias.sql` en `femisalud_dev`.
-4. Verificar con las consultas del final del script.
+4. Ejecutar `08_agregar_ecografia_elizabeth.sql` para dar de alta la
+   ecografía de Elizabeth.
+5. Verificar con las consultas del final de cada script.

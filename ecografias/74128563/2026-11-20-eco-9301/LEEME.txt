@@ -1,4 +1,4 @@
-CONTENIDO DE ESTA CARPETA
+﻿CONTENIDO DE ESTA CARPETA
 =========================
 
 Paciente : MELISSA KATHERINE SANDOVAL RIOS
@@ -8,6 +8,7 @@ ID eco   : 9301
 Fecha    : 2026-11-20
 Semanas  : 20
 Archivo  : 01.jpg
+Video    : video-01.mp4
 Contenido: Perfil fetal de 20 semanas.
 
 URL publica:
