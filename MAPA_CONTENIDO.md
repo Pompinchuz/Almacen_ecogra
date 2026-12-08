@@ -108,4 +108,11 @@ Orden:
 3. Ejecutar `07_actualizar_rutas_ecografias.sql` en `femisalud_dev`.
 4. Ejecutar `08_agregar_ecografia_elizabeth.sql` para dar de alta la
    ecografía de Elizabeth.
-5. Verificar con las consultas del final de cada script.
+5. Ejecutar `09_ecografia_videos.sql` para registrar los videos y que el
+   portal pueda mostrarlos.
+6. Verificar con las consultas del final de cada script.
+
+El portal ya puede mostrar varias imágenes y reproducir `video-01.mp4` en la
+galería de la paciente. Para agregar una imagen adicional (ej. `02.jpg`),
+sube el archivo y registra una fila nueva en `m99_imagen_ecografia` usando el
+modelo comentado al final de `09_ecografia_videos.sql`.
