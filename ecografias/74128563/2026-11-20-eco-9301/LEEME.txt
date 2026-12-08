@@ -1,0 +1,17 @@
+CONTENIDO DE ESTA CARPETA
+=========================
+
+Paciente : MELISSA KATHERINE SANDOVAL RIOS
+DNI      : 74128563
+Tipo     : Ecografia obstetrica
+ID eco   : 9301
+Fecha    : 2026-11-20
+Semanas  : 20
+Archivo  : 01.jpg
+Contenido: Perfil fetal de 20 semanas.
+
+URL publica:
+https://raw.githubusercontent.com/Pompinchuz/Almacen_ecogra/main/ecografias/74128563/2026-11-20-eco-9301/01.jpg
+
+Nota: la imagen es ilustrativa para la demo. Si tienes la ecografia real de
+la paciente, reemplaza 01.jpg manteniendo el mismo nombre.

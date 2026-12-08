@@ -1,0 +1,17 @@
+CONTENIDO DE ESTA CARPETA
+=========================
+
+Paciente : JENNYFER ALEXANDRA VILLALOBOS CRUZ
+DNI      : 73591428
+Tipo     : Ecografia obstetrica
+ID eco   : 9302
+Fecha    : 2026-11-20
+Semanas  : 28
+Archivo  : 01.jpg
+Contenido: Ecografia 3D/4D de tercer trimestre.
+
+URL publica:
+https://raw.githubusercontent.com/Pompinchuz/Almacen_ecogra/main/ecografias/73591428/2026-11-20-eco-9302/01.jpg
+
+Nota: la imagen es ilustrativa para la demo. Si tienes la ecografia real de
+la paciente, reemplaza 01.jpg manteniendo el mismo nombre.

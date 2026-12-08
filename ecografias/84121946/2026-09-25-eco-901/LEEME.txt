@@ -1,0 +1,17 @@
+CONTENIDO DE ESTA CARPETA
+=========================
+
+Paciente : ANA LUCIA QUISPE RAMOS
+DNI      : 84121946
+Tipo     : Ecografia obstetrica
+ID eco   : 901
+Fecha    : 2026-09-25
+Semanas  : 29
+Archivo  : 01.jpg
+Contenido: Ecografia de 29 semanas + video.
+
+URL publica:
+https://raw.githubusercontent.com/Pompinchuz/Almacen_ecogra/main/ecografias/84121946/2026-09-25-eco-901/01.jpg
+
+Nota: la imagen es ilustrativa para la demo. Si tienes la ecografia real de
+la paciente, reemplaza 01.jpg manteniendo el mismo nombre.

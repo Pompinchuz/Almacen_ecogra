@@ -1,0 +1,17 @@
+CONTENIDO DE ESTA CARPETA
+=========================
+
+Paciente : OLGA LIDIA RODAS CARRASCO
+DNI      : 71452836
+Tipo     : Resultado medico
+ID eco   : -
+Fecha    : 2026-11-20
+Semanas  : -
+Archivo  : 01.jpg
+Contenido: Monitor de presion arterial / laboratorio.
+
+URL publica:
+https://raw.githubusercontent.com/Pompinchuz/Almacen_ecogra/main/resultados_medicos/71452836/2026-11-20-hipertension/01.jpg
+
+Nota: la imagen es ilustrativa para la demo. Si tienes la ecografia real de
+la paciente, reemplaza 01.jpg manteniendo el mismo nombre.

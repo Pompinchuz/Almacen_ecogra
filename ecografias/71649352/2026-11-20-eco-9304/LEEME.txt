@@ -1,0 +1,17 @@
+CONTENIDO DE ESTA CARPETA
+=========================
+
+Paciente : ROSA ELENA BANCES CHUNGA
+DNI      : 71649352
+Tipo     : Ecografia obstetrica
+ID eco   : 9304
+Fecha    : 2026-11-20
+Semanas  : 33
+Archivo  : 01.jpg
+Contenido: Ecografia de 33 semanas.
+
+URL publica:
+https://raw.githubusercontent.com/Pompinchuz/Almacen_ecogra/main/ecografias/71649352/2026-11-20-eco-9304/01.jpg
+
+Nota: la imagen es ilustrativa para la demo. Si tienes la ecografia real de
+la paciente, reemplaza 01.jpg manteniendo el mismo nombre.

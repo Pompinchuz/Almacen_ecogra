@@ -1,0 +1,17 @@
+CONTENIDO DE ESTA CARPETA
+=========================
+
+Paciente : FIORELLA CRISTINA PUICON VILLEGAS
+DNI      : 74523691
+Tipo     : Ecografia obstetrica
+ID eco   : 9402
+Fecha    : 2026-11-20
+Semanas  : 32
+Archivo  : 01.jpg
+Contenido: Ecografia de tercer trimestre.
+
+URL publica:
+https://raw.githubusercontent.com/Pompinchuz/Almacen_ecogra/main/ecografias/74523691/2026-11-20-eco-9402/01.jpg
+
+Nota: la imagen es ilustrativa para la demo. Si tienes la ecografia real de
+la paciente, reemplaza 01.jpg manteniendo el mismo nombre.

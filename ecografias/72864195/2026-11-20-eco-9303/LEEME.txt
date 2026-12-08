@@ -1,0 +1,17 @@
+CONTENIDO DE ESTA CARPETA
+=========================
+
+Paciente : CINTHIA DEL PILAR RODRIGUEZ VASQUEZ
+DNI      : 72864195
+Tipo     : Ecografia obstetrica
+ID eco   : 9303
+Fecha    : 2026-11-20
+Semanas  : 10
+Archivo  : 01.jpg
+Contenido: Embrion temprano, 10-12 semanas.
+
+URL publica:
+https://raw.githubusercontent.com/Pompinchuz/Almacen_ecogra/main/ecografias/72864195/2026-11-20-eco-9303/01.jpg
+
+Nota: la imagen es ilustrativa para la demo. Si tienes la ecografia real de
+la paciente, reemplaza 01.jpg manteniendo el mismo nombre.

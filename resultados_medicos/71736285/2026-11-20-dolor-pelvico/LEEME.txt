@@ -1,0 +1,17 @@
+CONTENIDO DE ESTA CARPETA
+=========================
+
+Paciente : LUCIA ISABEL VARGAS TORRES
+DNI      : 71736285
+Tipo     : Resultado medico
+ID eco   : -
+Fecha    : 2026-11-20
+Semanas  : -
+Archivo  : 01.jpg
+Contenido: Ecografia pelvica / informe ginecologico.
+
+URL publica:
+https://raw.githubusercontent.com/Pompinchuz/Almacen_ecogra/main/resultados_medicos/71736285/2026-11-20-dolor-pelvico/01.jpg
+
+Nota: la imagen es ilustrativa para la demo. Si tienes la ecografia real de
+la paciente, reemplaza 01.jpg manteniendo el mismo nombre.

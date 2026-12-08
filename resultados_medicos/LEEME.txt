@@ -1,0 +1,13 @@
+RESULTADOS MEDICOS (PACIENTES NO GESTANTES)
+===========================================
+
+Cada carpeta es un DNI de paciente. Dentro va una carpeta por atencion:
+
+  <DNI>/<AAAA-MM-DD>-<motivo>/
+
+Archivos esperados:
+  01.jpg          resultado principal (laboratorio, ecografia, informe)
+  02.jpg, 03.jpg  resultados adicionales (opcional)
+
+Estos archivos aun no se muestran en el portal. El modulo de resultados
+medicos para no gestantes esta pendiente de implementar.

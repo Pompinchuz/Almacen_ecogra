@@ -1,0 +1,17 @@
+CONTENIDO DE ESTA CARPETA
+=========================
+
+Paciente : YANINA MERCEDES CIEZA ALVARADO
+DNI      : 73859412
+Tipo     : Ecografia obstetrica
+ID eco   : 9401
+Fecha    : 2026-11-20
+Semanas  : 24
+Archivo  : 01.jpg
+Contenido: Perfil fetal de segundo trimestre.
+
+URL publica:
+https://raw.githubusercontent.com/Pompinchuz/Almacen_ecogra/main/ecografias/73859412/2026-11-20-eco-9401/01.jpg
+
+Nota: la imagen es ilustrativa para la demo. Si tienes la ecografia real de
+la paciente, reemplaza 01.jpg manteniendo el mismo nombre.

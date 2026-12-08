@@ -1,0 +1,12 @@
+PACIENTE SIN ECOGRAFIA REGISTRADA
+================================
+
+Paciente: ELIZABETH CAMPOS DOMINGUEZ
+DNI     : 78451259
+
+En femisalud_dev esta gestante, pero no tiene fila en
+m99_ecografia_obstetrica. Si se le registra una ecografia, crear una carpeta:
+
+  2026-MM-DD-eco-<idregistro>/01.jpg
+
+y actualizar la URL en la base.

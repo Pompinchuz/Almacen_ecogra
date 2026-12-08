@@ -1,0 +1,8 @@
+FIRMAS DE DOCTORES
+==================
+
+  dr-rodolfo-pizarro.png     -> medico id 1
+  dra-joanssye-guevara.png   -> medico id 2
+
+Los archivos firma_doctor.png, firma_doctor2.png y firma_doctor3.png son
+versiones anteriores. La base debe apuntar a los nombres nuevos.

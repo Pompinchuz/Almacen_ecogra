@@ -1,0 +1,17 @@
+CONTENIDO DE ESTA CARPETA
+=========================
+
+Paciente : MARIA FERNANDA ACOSTA SALCEDO
+DNI      : 72958314
+Tipo     : Resultado medico
+ID eco   : -
+Fecha    : 2026-11-20
+Semanas  : -
+Archivo  : 01.jpg
+Contenido: Tira reactiva / urocultivo / laboratorio.
+
+URL publica:
+https://raw.githubusercontent.com/Pompinchuz/Almacen_ecogra/main/resultados_medicos/72958314/2026-11-20-infeccion-urinaria/01.jpg
+
+Nota: la imagen es ilustrativa para la demo. Si tienes la ecografia real de
+la paciente, reemplaza 01.jpg manteniendo el mismo nombre.

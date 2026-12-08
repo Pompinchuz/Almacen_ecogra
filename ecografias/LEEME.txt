@@ -1,0 +1,14 @@
+ECOGRAFIAS
+==========
+
+Cada carpeta es un DNI de paciente. Dentro va una carpeta por estudio:
+
+  <DNI>/<AAAA-MM-DD>-eco-<idregistro>/
+
+Archivos esperados:
+  01.jpg          imagen principal
+  02.jpg, 03.jpg  imagenes adicionales (opcional)
+  video-01.mp4    video (opcional)
+
+El detalle de cada carpeta esta en MAPA_CONTENIDO.md y en el LEEME.txt
+de cada estudio.
