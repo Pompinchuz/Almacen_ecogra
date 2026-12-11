@@ -10,5 +10,10 @@ Archivos esperados:
   02.jpg, 03.jpg  imagenes adicionales (opcional)
   video-01.mp4    video (opcional)
 
+Formato de video recomendado:
+  - H.264 (avc1) + yuv420p, con AAC si lleva audio.
+  - NO usar MPEG-4 Part 2 (mp4v): Chrome, Edge y Firefox no lo reproducen.
+  - Guardar con -movflags +faststart para que empiece rápido en el navegador.
+
 El detalle de cada carpeta esta en MAPA_CONTENIDO.md y en el LEEME.txt
 de cada estudio.
